@@ -1,29 +1,37 @@
 <p align="center">
-  <img src="banner.png" alt="MilaniCode" width="100%">
+  <img src="banner.png?v=2" alt="MilaniCode" width="100%">
 </p>
 
-<br>
-
-<table align="center">
+<table>
   <tr>
+    <td width="156" align="center" valign="middle">
+      <img src="ai.png?v=2" alt="AI Automation" width="140">
+    </td>
     <td valign="middle">
-      <img src="ai.png" alt="AI Automation" width="130" align="left" hspace="14">
       • Agents<br>
       • Workflows<br>
       • Trading
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="data.png?v=2" alt="Data Analytics" width="140">
+    </td>
     <td valign="middle">
-      <img src="data.png" alt="Data Analytics" width="130" align="left" hspace="14">
       • KPIs<br>
       • Dashboards<br>
       • ETL
     </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="blockchain.png?v=2" alt="Blockchain" width="140">
+    </td>
     <td valign="middle">
-      <img src="blockchain.png" alt="Blockchain" width="130" align="left" hspace="14">
-      • Smart Contracts<br>
+      • Smart&nbsp;Contracts<br>
       • Wallets<br>
       • Stablecoins<br>
-      • Security Frameworks
+      • Security&nbsp;Frameworks
     </td>
   </tr>
 </table>
