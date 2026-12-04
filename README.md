@@ -47,4 +47,4 @@
 
 <img src="brazil.png" alt="Brazil" width="22" height="15" align="absmiddle"> Born in Brazil
 &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-<img src="italy.png" alt="Italy" width="22" height="15" align="absmiddle"> Italian citizenship · eligible to work in the EU
+<img src="italy.png" alt="Italy" width="22" height="15" align="absmiddle"> Italian citizenship · Eligible to work in the EU
