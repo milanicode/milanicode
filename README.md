@@ -4,14 +4,20 @@
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center" valign="top">
-      <img src="ai.png?v=3" alt="AI Automation" width="148">
+    <td width="33%" align="center" valign="bottom">
+      <img src="spacer.png" width="600" height="1" alt="">
+      <br>
+      <img src="ai.png?v=3" alt="AI Automation" width="168">
     </td>
-    <td width="33%" align="center" valign="top">
-      <img src="data.png?v=3" alt="Data Analytics" width="148">
+    <td width="33%" align="center" valign="bottom">
+      <img src="spacer.png" width="600" height="1" alt="">
+      <br>
+      <img src="data.png?v=3" alt="Data Analytics" width="168">
     </td>
-    <td width="33%" align="center" valign="top">
-      <img src="blockchain.png?v=3" alt="Blockchain" width="148">
+    <td width="33%" align="center" valign="bottom">
+      <img src="spacer.png" width="600" height="1" alt="">
+      <br>
+      <img src="blockchain.png?v=3" alt="Blockchain" width="168">
     </td>
   </tr>
   <tr>
